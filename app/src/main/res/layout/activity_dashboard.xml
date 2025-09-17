@@ -1,0 +1,49 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:background="@color/white">
+
+    <!-- top user info -->
+    <LinearLayout
+        android:id="@+id/user_info_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@color/white"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:id="@+id/brand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="yourfitnesspal."
+            android:textColor="@color/custom_red"
+            android:textSize="30sp"
+            android:gravity="center"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- frame layout for fragment -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_below="@id/user_info_section"
+        android:layout_above="@id/bottom_navbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- bottom Navigation menu -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#212529"
+        app:itemIconTint="@color/custom_red"
+        app:itemTextColor="@color/custom_red"
+        app:itemRippleColor="@android:color/transparent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</RelativeLayout>

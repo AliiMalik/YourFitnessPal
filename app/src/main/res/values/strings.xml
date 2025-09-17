@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">YourFitnessPal</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string-array name="goal_types">
+        <item>Lose Weight</item>
+        <item>Gain Muscle</item>
+        <item>Maintain Weight</item>
+    </string-array>
+
+    <string-array name="fitness_levels">
+        <item>Beginner</item>
+        <item>Intermediate</item>
+        <item>Advanced</item>
+    </string-array>
+
+
+</resources>
+
